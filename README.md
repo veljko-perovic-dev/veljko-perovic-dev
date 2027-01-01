@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi, I'm Veljko 👋
 
-<!--
-**veljko-perovic-dev/veljko-perovic-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack developer from Serbia.
 
-Here are some ideas to get you started:
+- Worked on an eSIM app for travellers: first the mobile app, then I took over the backend and ran the whole system on my own
+- Worked on moving an old car workshop system from .NET Framework 4.8 to .NET 8 while people were still using it
+- Now building an app for booking coaches
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Most of my work is in private repos. Below are the parts I'd show you if we sat down for a coffee.
+
+C# · .NET · EF Core · PostgreSQL · SQL Server · Blazor · React · React Native · TypeScript
+
+[LinkedIn](https://www.linkedin.com/in/veljko-perovic-91b60b227/) · [veljkobiznis0@gmail.com](mailto:veljkobiznis0@gmail.com)
